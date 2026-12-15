@@ -14,12 +14,12 @@ Proficient With:
 - C#
 - C
 - TypeScript
+- Java
 
-OK With:
+Familiar With:
 - Python
 - Bash
 - SQL
-- Java
 
 <!--
 **BrysonR-Lewis/BrysonR-Lewis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
